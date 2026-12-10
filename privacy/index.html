@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burn - Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      color: #1f2937;
+      background: #ffffff;
+      padding: 32px 24px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; color: #111827; }
+    .effective-date { font-size: 14px; color: #6b7280; margin-bottom: 32px; }
+    h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; color: #111827; }
+    p, li { font-size: 16px; margin-bottom: 12px; }
+    ul { padding-left: 24px; margin-bottom: 16px; }
+    li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
+    th, td { text-align: left; padding: 10px 12px; border: 1px solid #e5e7eb; }
+    th { background: #f9fafb; font-weight: 600; color: #374151; }
+    td { color: #4b5563; }
+    a { color: #c2410c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact-box {
+      background: #f9fafb; border: 1px solid #e5e7eb;
+      border-radius: 8px; padding: 16px 20px; margin-top: 12px;
+    }
+    .contact-box p { margin-bottom: 4px; }
+    .summary-box {
+      background: #fff7ed; border: 1px solid #fed7aa;
+      border-radius: 8px; padding: 16px 20px; margin: 0 0 24px;
+    }
+    .summary-box h2 { margin-top: 0; }
+    .summary-box ul { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="effective-date">Effective date: December 10, 2026</p>
+  <p>
+    Burn ("the App") is a free personal writing app: you type a note, then keep it or burn it.
+    It is not a messaging app and never sends your notes to anyone. This policy explains what data the App handles,
+    how it is stored, and what happens when a note burns.
+  </p>
+  <p>
+    The App is made by Will James Douglas, an independent app developer based in Ireland who publishes apps as WillToForge ("we", "us").
+    He is the data controller for the personal data described in this policy, and you can reach him at the address in section 11.
+  </p>
+  <div class="summary-box">
+    <h2>The short version</h2>
+    <ul>
+      <li>Your notes are saved only on your phone, encrypted. There is no account and no sign-in.</li>
+      <li>The App has no analytics, no ads, no crash reporting and no server of ours. It never sends your notes anywhere.</li>
+      <li>Notes are not included in Android's phone backup and are not moved to a new phone.</li>
+      <li>When a note burns, its key is destroyed first, so nothing left behind can be read. Burned notes cannot be recovered, not even by us.</li>
+      <li>Screenshots are allowed. A screenshot is a copy outside the App, and burning the note does not delete it.</li>
+      <li>You can check it: turn on airplane mode and the App still works fully.</li>
+    </ul>
+  </div>
+
+  <h2>1. Data the App handles</h2>
+  <p>The App stores the following on your device only:</p>
+  <ul>
+    <li><strong>Notes</strong> - the text you choose to keep.</li>
+    <li><strong>Partly burned notes</strong> - if you pause a burn and choose Save as is: only the words that survived, plus the shape of the burn so it looks the same each time you open it.</li>
+    <li><strong>Preferences</strong> - whether fire sound is on and which burn speed you picked.</li>
+  </ul>
+  <p>The App does not collect your name, email address, location, contacts, photos, or any other personal information.</p>
+
+  <h2>2. How your notes are stored</h2>
+  <p>
+    Each note is encrypted on your phone (AES-GCM) with its own random key. The key is kept in your phone's secure key storage
+    (the Android Keystore, or the iPhone Keychain set to "this device only"). Keys never leave the phone.
+  </p>
+  <p>
+    The App turns off Android's app backup, so your notes are not copied to your Google account and do not come back on a new phone.
+    On iPhone, an iCloud or computer backup may contain the encrypted note files, but not their keys, so they cannot be opened.
+  </p>
+
+  <h2>3. Burning a note</h2>
+  <ul>
+    <li>When a note burns completely, the App destroys its key first, then deletes the encrypted note and its entry in the list. Anything left behind in storage is unreadable.</li>
+    <li>Every time a note is saved, it is encrypted with a new key and the old key is destroyed, so earlier versions cannot be read either.</li>
+    <li>When a kept note starts to burn, its full text is replaced straight away by what is left, and updated as the fire spreads. Closing the App mid-burn does not bring burned words back.</li>
+    <li>A note you burn straight from the writing screen, without keeping it, is never saved at all unless you pause the burn and choose Save as is.</li>
+    <li>Burned words cannot be undone or recovered by you, by the App, or by us.</li>
+  </ul>
+  <p>
+    The App cannot delete copies made outside it: screenshots, text you copied and pasted elsewhere, or anything your keyboard app stores.
+  </p>
+
+  <h2>4. Third-party services</h2>
+  <table>
+    <thead><tr><th>Category</th><th>Used?</th></tr></thead>
+    <tbody>
+      <tr><td>Analytics or tracking</td><td>No</td></tr>
+      <tr><td>Advertising</td><td>No</td></tr>
+      <tr><td>Crash reporting</td><td>No</td></tr>
+      <tr><td>Social media SDKs</td><td>No</td></tr>
+      <tr><td>Account / login services</td><td>No</td></tr>
+      <tr><td>Payments</td><td>No</td></tr>
+    </tbody>
+  </table>
+
+  <h2>5. Permissions</h2>
+  <ul>
+    <li><strong>Vibration</strong> - for small taps of feedback when a note catches fire, pauses and finishes burning.</li>
+    <li><strong>Audio settings</strong> - to play the fire sound. The App never records audio and has no microphone permission.</li>
+    <li><strong>Internet access</strong> - included by the app framework the App is built with. The App itself makes no network requests and sends nothing.</li>
+  </ul>
+  <p>The App does not use the camera, microphone, location, contacts, photos, or any other sensitive device sensors.</p>
+
+  <h2>6. Data sharing</h2>
+  <p>
+    We do not sell, trade, rent, or share your data with anyone. Your notes never reach us.
+    If you email us, we keep your email address and message only to answer you and to fix problems you report, and we delete them on request.
+  </p>
+
+  <h2>7. Data retention and deletion</h2>
+  <ul>
+    <li>Kept notes stay on your device until you burn them or uninstall the App.</li>
+    <li>Burned notes are gone as described in section 3.</li>
+    <li>Uninstalling the App removes all of its data and keys.</li>
+    <li>To delete emails you have sent us, ask us at the address below.</li>
+  </ul>
+
+  <h2>8. Children's privacy</h2>
+  <p>The App is not directed at children under the age of 13. We do not knowingly collect any information from children.</p>
+
+  <h2>9. Your rights</h2>
+  <p>
+    Under the GDPR you have the right to access, correct or delete personal data we hold about you, to object to or restrict its use,
+    and to receive a copy of it. Because your notes never reach us, in practice this applies to emails you have sent us.
+    Write to the address below and we will reply within one month.
+  </p>
+  <p>
+    You can also complain to the Irish Data Protection Commission (<a href="https://www.dataprotection.ie">dataprotection.ie</a>)
+    or the data protection authority where you live.
+  </p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date,
+    and important changes will also be mentioned in the App's release notes.
+  </p>
+
+  <h2>11. Contact</h2>
+  <div class="contact-box">
+    <p>Email: <a href="mailto:glue2forge@gmail.com">glue2forge@gmail.com</a></p>
+    <p>App: Burn (WillToForge)</p>
+  </div>
+</body>
+</html>
